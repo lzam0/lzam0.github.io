@@ -7,6 +7,7 @@ import Reveal from "./Reveal";
 const accents = {
   yellow: "bg-yellow-50 group-hover:bg-yellow-100",
   green: "bg-green-50 group-hover:bg-green-100",
+  blue: "bg-sky-50 group-hover:bg-sky-100",
 };
 
 // Case studies stack vertically, newest first. On desktop each card puts the
@@ -47,6 +48,17 @@ const caseStudies: {
     desktop: "/images/projects/ev-charging-optimiser/result.jpg",
     mobile: "/images/projects/ev-charging-optimiser/m-result.jpg",
     accent: "green",
+  },
+  {
+    title: "ASL Hand Gesture Recognition",
+    tagline: "Teaching a model to read sign language letters",
+    description:
+      "A university group project that turns photos of hands signing A to J into 21 key points, then races three models to name the letter. The random forest won with 96.35% on unseen hands.",
+    tags: ["Machine learning", "Group project", "Completed"],
+    href: "/case-studies/asl-gesture-recognition",
+    desktop: "/images/projects/asl-gesture-recognition/card.jpg",
+    mobile: "/images/projects/asl-gesture-recognition/reel-title.jpg",
+    accent: "blue",
   },
 ];
 
